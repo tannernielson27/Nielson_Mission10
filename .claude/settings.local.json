@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:/Users/wildd/Desktop/IS 413/Mission10Assignment/backend/Mission10Assignment\" && dotnet build 2>&1)",
+      "Bash(cd \"C:/Users/wildd/Desktop/IS 413/Mission10Assignment/frontend/frontend\" && npm run build 2>&1)",
+      "Bash(cd \"C:/Users/wildd/Desktop/IS 413/Mission10Assignment/frontend/frontend\" && npm run dev 2>&1)",
+      "Bash(cd \"C:/Users/wildd/Desktop/IS 413/Mission10Assignment/backend/Mission10Assignment/Mission10Assignment\" && sqlite3 BowlingLeague.sqlite \".schema Bowlers\" && sqlite3 BowlingLeague.sqlite \".schema Teams\")",
+      "Bash(powershell -Command \"Stop-Process -Name 'Mission10Assignment' -Force\" 2>&1)",
+      "Bash(cd \"C:/Users/wildd/Desktop/IS 413/Mission10Assignment/backend/Mission10Assignment/Mission10Assignment\" && python -c \"\nimport sqlite3\nconn = sqlite3.connect\\('BowlingLeague.sqlite'\\)\nc = conn.cursor\\(\\)\nc.execute\\(\\\\\"SELECT COUNT\\(*\\) FROM Bowlers b JOIN Teams t ON b.TeamID = t.TeamID WHERE t.TeamName IN \\('Marlins', 'Sharks'\\)\\\\\"\\)\nprint\\('Marlins/Sharks bowler count:', c.fetchone\\(\\)[0]\\)\nc.execute\\(\\\\\"SELECT b.BowlerFirstName, b.BowlerLastName, t.TeamName FROM Bowlers b JOIN Teams t ON b.TeamID = t.TeamID WHERE t.TeamName IN \\('Marlins', 'Sharks'\\) ORDER BY t.TeamName\\\\\"\\)\nprint\\(\\)\nfor row in c.fetchall\\(\\): print\\(row\\)\nconn.close\\(\\)\n\")"
+    ]
+  }
+}

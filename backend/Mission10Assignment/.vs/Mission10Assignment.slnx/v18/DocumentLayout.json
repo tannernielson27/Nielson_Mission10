@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3B59D69D-F0A7-4453-B2DC-44F2B53D1B2A}|Mission10Assignment\\Mission10Assignment.csproj|c:\\users\\wildd\\desktop\\is 413\\mission10assignment\\backend\\mission10assignment\\mission10assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B59D69D-F0A7-4453-B2DC-44F2B53D1B2A}|Mission10Assignment\\Mission10Assignment.csproj|solutionrelative:mission10assignment\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B59D69D-F0A7-4453-B2DC-44F2B53D1B2A}|Mission10Assignment\\Mission10Assignment.csproj|c:\\users\\wildd\\desktop\\is 413\\mission10assignment\\backend\\mission10assignment\\mission10assignment\\data\\bowler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B59D69D-F0A7-4453-B2DC-44F2B53D1B2A}|Mission10Assignment\\Mission10Assignment.csproj|solutionrelative:mission10assignment\\data\\bowler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B59D69D-F0A7-4453-B2DC-44F2B53D1B2A}|Mission10Assignment\\Mission10Assignment.csproj|c:\\users\\wildd\\desktop\\is 413\\mission10assignment\\backend\\mission10assignment\\mission10assignment\\data\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B59D69D-F0A7-4453-B2DC-44F2B53D1B2A}|Mission10Assignment\\Mission10Assignment.csproj|solutionrelative:mission10assignment\\data\\team.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B59D69D-F0A7-4453-B2DC-44F2B53D1B2A}|Mission10Assignment\\Mission10Assignment.csproj|c:\\users\\wildd\\desktop\\is 413\\mission10assignment\\backend\\mission10assignment\\mission10assignment\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B59D69D-F0A7-4453-B2DC-44F2B53D1B2A}|Mission10Assignment\\Mission10Assignment.csproj|solutionrelative:mission10assignment\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B59D69D-F0A7-4453-B2DC-44F2B53D1B2A}|Mission10Assignment\\Mission10Assignment.csproj|c:\\users\\wildd\\desktop\\is 413\\mission10assignment\\backend\\mission10assignment\\mission10assignment\\data\\bowlingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3B59D69D-F0A7-4453-B2DC-44F2B53D1B2A}|Mission10Assignment\\Mission10Assignment.csproj|solutionrelative:mission10assignment\\data\\bowlingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3B59D69D-F0A7-4453-B2DC-44F2B53D1B2A}|Mission10Assignment\\Mission10Assignment.csproj|c:\\users\\wildd\\desktop\\is 413\\mission10assignment\\backend\\mission10assignment\\mission10assignment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3B59D69D-F0A7-4453-B2DC-44F2B53D1B2A}|Mission10Assignment\\Mission10Assignment.csproj|solutionrelative:mission10assignment\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\Mission10Assignment\\Program.cs",
+              "RelativeDocumentMoniker": "Mission10Assignment\\Program.cs",
+              "ToolTip": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\Mission10Assignment\\Program.cs",
+              "RelativeToolTip": "Mission10Assignment\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:46:40.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Team.cs",
+              "DocumentMoniker": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\Mission10Assignment\\Data\\Team.cs",
+              "RelativeDocumentMoniker": "Mission10Assignment\\Data\\Team.cs",
+              "ToolTip": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\Mission10Assignment\\Data\\Team.cs",
+              "RelativeToolTip": "Mission10Assignment\\Data\\Team.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:46:22.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bowler.cs",
+              "DocumentMoniker": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\Mission10Assignment\\Data\\Bowler.cs",
+              "RelativeDocumentMoniker": "Mission10Assignment\\Data\\Bowler.cs",
+              "ToolTip": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\Mission10Assignment\\Data\\Bowler.cs",
+              "RelativeToolTip": "Mission10Assignment\\Data\\Bowler.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:35:12.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\Mission10Assignment\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Mission10Assignment\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\Mission10Assignment\\WeatherForecast.cs",
+              "RelativeToolTip": "Mission10Assignment\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:46:39.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\Mission10Assignment\\appsettings.json",
+              "RelativeDocumentMoniker": "Mission10Assignment\\appsettings.json",
+              "ToolTip": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\Mission10Assignment\\appsettings.json",
+              "RelativeToolTip": "Mission10Assignment\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-13T14:44:21.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BowlingDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\Mission10Assignment\\Data\\BowlingDbContext.cs",
+              "RelativeDocumentMoniker": "Mission10Assignment\\Data\\BowlingDbContext.cs",
+              "ToolTip": "C:\\Users\\wildd\\Desktop\\IS 413\\Mission10Assignment\\backend\\Mission10Assignment\\Mission10Assignment\\Data\\BowlingDbContext.cs",
+              "RelativeToolTip": "Mission10Assignment\\Data\\BowlingDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T14:36:07.2Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
